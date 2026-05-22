@@ -1,17 +1,68 @@
-# first_flutter_app
+# Лабораторная работа №2. Знакомство с Flutter
 
-A new Flutter project.
+---
 
-## Getting Started
+## Простое Flutter-приложение
 
-This project is a starting point for a Flutter application.
+Проект предназначен для изучения основ Flutter. В нем реализовано простое приложение, иллюстрирующее базовые виджеты фреймворка, способы работы с состоянием приложения и функцию горячей перезагрузки.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Основная информация 
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**ФИО:** Гвоздева В.А, Деушев Т.Т  
+**Группа:** ИСП-231  
+**Дата:** 22.05.2026 
+
+---
+
+## Стек и версии
+
+- **Flutter** 3.41.7
+- **Dart** 3.11.5
+- **Платформа** Web (Chrome)
+- **IDE:** VS Code
+
+---
+
+## Скриншот приложения
+
+![Главный экран приложения](/img/step9_Gvozdeva_Deushev.png)
+
+---
+
+## Как запустить
+
+### 1. Клонировать репозиторий
+
+```bash
+### Скопировать репозиторий
+git clone https://github.com/nika0-0-11/Flutter_Lab2_Gvozdeva_Deushev
+
+### Перейти в папку проекта
+cd Flutter_Lab2_Gvozdeva_Deushev/
+```
+
+### 2. Установить зависимотси
+
+```bash
+### Установить зависимости
+flutter pub get
+```
+
+### 3. Запустить приложение
+
+```bash
+### Запуск приложения
+flutter run -d chrome
+```
+
+---
+
+## Что изучили
+
+- Основную структуру Flutter-проекта и роль папки `lib/`
+- Как строить дерево виджетов
+- Разница между `StatelessWidget` и `StatefulWidget`
+- Использование Hot Reload (`r`) для мгновенного обновления UI без потери состояния
+- Настройку фона через `Container`, `BoxDecoration` и `LinearGradient`
